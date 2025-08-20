@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #141414;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .card {
+        background-color: #1f1f1f;
+        text-align: center;
+        padding: 20px;
+        border-radius: 15px;
+        width: 300px;
+        color: white;
+    }
+
+    .profile-img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        margin-bottom: 15px;
+        object-fit: cover;
+    }
+
+    h2 {
+        margin: 0;
+        font-size: 1.4em;
+    }
+
+    .location {
+        color: #b3ff00;
+        font-size: 0.9em;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-style: italic;
+        font-size: 0.9em;
+        margin-bottom: 20px;
+        color: #cccccc;
+    }
+
+    .btn {
+        display: block;
+        background-color: #333333;
+        color: white;
+        text-decoration: none;
+        padding: 10px;
+        margin: 8px 0;
+        border-radius: 8px;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background-color: #4d4d4d;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <img src=".//assets/images/avatar-jessica.jpeg" alt="Profile" class="profile-img">
+    <h2>Jessica Randall</h2>
+    <div class="location">London, United Kingdom</div>
+    <p>"Front-end developer and avid reader."</p>
+    <a href="#" class="btn">GitHub</a>
+    <a href="#" class="btn">Frontend Mentor</a>
+    <a href="#" class="btn">LinkedIn</a>
+    <a href="#" class="btn">Twitter</a>
+    <a href="#" class="btn">Instagram</a>
+</div>
+
+</body>
+</html>
